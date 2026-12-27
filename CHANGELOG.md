@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- **Project**: CI runs on GitHub's runners, because Valiot's own refuse public
+  repositories. Refreshed the development dependencies (`ex_doc` 0.40.3 →
+  0.40.5, `stream_data` 1.3.0 → 1.4.0).
+
 ## v0.2.0 — 2026-11-06
 
 Multicast class 1 I/O in the T→O direction, in both roles — the transport
